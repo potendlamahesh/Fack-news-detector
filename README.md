@@ -1,5 +1,7 @@
 # Fake News Detector
 
+[![CI](https://github.com/potendlamahesh/Fack-news-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/potendlamahesh/Fack-news-detector/actions) ![Python](https://img.shields.io/badge/python-3.11-blue) ![License](https://img.shields.io/badge/license-MIT-green)
+
 A Streamlit app that classifies a headline or article as **FAKE** or **REAL** and shows which words pushed the decision. Built with TF-IDF features and Logistic Regression in scikit-learn.
 
 ## Features
